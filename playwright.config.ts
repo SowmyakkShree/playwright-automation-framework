@@ -35,6 +35,7 @@ export default defineConfig({
   use: {
   /* Base URL */
   // baseURL: 'http://localhost:3000',
+    baseURL: process.env.BASE_URL || 'https://www.saucedemo.com',
 
   /* Screenshot for every test */
 screenshot: 'only-on-failure',
